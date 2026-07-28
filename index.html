@@ -1,211 +1,438 @@
-
-
-
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title id="site-title"></title>
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1722823328410630');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1722823328410630&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-  <!-- Fonts + Icons -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" />
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>𝘾𝘼 𝙉𝙄𝙏𝙄𝙉 𝙈𝙐𝙍𝘼𝙍𝙆𝘼 | Index Trading Desk</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Meta Pixel Code -->
+    <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init', '1077618631367519');fbq('track', 'PageView');</script>
+    <noscript><img height="1" width="1" style="display:none"src="https://www.facebook.com/tr?id=1077618631367519&ev=PageView&noscript=1"/></noscript>
+    <!-- End Meta Pixel Code -->
 
-  <style>
-    body {
-      font-family: 'Poppins', sans-serif;
-      margin: 0; padding: 0;
-      background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
-      color: #fff;
-    }
-    .hero {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 40px 20px;
-      background: url('https://www.transparenttextures.com/patterns/cubes.png');
-    }
-    .glass-box {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255,255,255,0.15);
-      border-radius: 20px;
-      padding: 40px 25px;
-      box-shadow: 0 8px 30px rgba(0,0,0,0.4);
-      backdrop-filter: blur(10px);
-      max-width: 650px;
-      width: 100%;
-    }
-    .logo img {
-      width: 120px; height: 120px;
-      border-radius: 50%;
-      border: 3px solid #ffcc00;
-      object-fit: cover;
-      margin-bottom: 20px;
-      transition: transform 0.3s ease;
-    }
-    .logo img:hover {
-      transform: scale(1.08);
-    }
-    h1 {
-      font-weight: 700;
-      color: #ffcc00;
-      font-size: 2rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-    }
-    .crown {
-      color: gold;
-      animation: shine 2s infinite linear;
-    }
-    @keyframes shine {
-      0% { opacity: 0.6; transform: scale(1); }
-      50% { opacity: 1; transform: scale(1.3); }
-      100% { opacity: 0.6; transform: scale(1); }
-    }
-    h2 {
-      font-weight: 600;
-      margin-top: 30px;
-      color: #00ffb3;
-    }
-    p {
-      color: #ddd;
-      margin: 10px 0;
-      font-size: 16px;
-    }
-    a.cta-btn {
-      background: linear-gradient(90deg, #0072ff, #00c6ff);
-      padding: 14px 40px;
-      border-radius: 50px;
-      font-size: 18px;
-      color: #fff;
-      font-weight: 600;
-      display: inline-block;
-      margin: 18px 0;
-      text-decoration: none;
-      transition: all 0.3s ease;
-      box-shadow: 0 4px 15px rgba(0, 198, 255, 0.4);
-      animation: pulse 1.5s infinite;
-    }
-    @keyframes pulse {
-      0% { box-shadow: 0 0 0 0 rgba(0,198,255,0.7); }
-      70% { box-shadow: 0 0 0 20px rgba(0,198,255,0); }
-      100% { box-shadow: 0 0 0 0 rgba(0,198,255,0); }
-    }
-    .highlight {
-      color: #00ff88;
-      font-weight: 600;
-    }
-    .stats {
-      display: flex;
-      justify-content: center;
-      margin: 20px 0;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    .stat-box {
-      background: rgba(255,255,255,0.08);
-      padding: 12px 20px;
-      border-radius: 12px;
-      font-size: 14px;
-      font-weight: 600;
-      color: #fff;
-    }
-    .benefits {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin: 20px 0;
-    }
-    .benefit-card {
-      background: rgba(255,255,255,0.05);
-      border: 1px solid rgba(255,255,255,0.1);
-      padding: 12px;
-      border-radius: 12px;
-      text-align: left;
-      font-size: 15px;
-    }
-    footer {
-      margin-top: 20px;
-      font-size: 13px;
-      color: #aaa;
-    }
-  </style>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px 16px 40px 16px;
+            font-family: 'Outfit', sans-serif;
+            background: #08070b;
+            color: #f3f0ff;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Abstract Rich Luxury Background Glows */
+        .bg-shapes {
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            overflow: hidden;
+            background: radial-gradient(circle at 50% 10%, #150f26 0%, #08070b 80%);
+        }
+
+        .shape {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            pointer-events: none;
+        }
+
+        .s1 { width: 350px; height: 350px; background: rgba(232, 184, 75, 0.12); top: -50px; left: -50px; }
+        .s2 { width: 400px; height: 400px; background: rgba(138, 43, 226, 0.1); bottom: -100px; right: -100px; }
+
+        /* Top Notification Bar */
+        .top-banner {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: linear-gradient(90deg, #1f1338, #2a1b4e);
+            border-bottom: 1px solid rgba(232, 184, 75, 0.2);
+            color: #e8b84b;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 8px 16px;
+            text-align: center;
+            z-index: 10;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        }
+
+        /* Unique Floating Card Layout */
+        .main-card {
+            width: 100%;
+            max-width: 420px;
+            background: rgba(18, 15, 26, 0.85);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid rgba(232, 184, 75, 0.25);
+            border-radius: 36px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            position: relative;
+            z-index: 2;
+            margin-top: 30px;
+            overflow: hidden;
+            animation: fadeInCard 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+
+        @keyframes fadeInCard {
+            from { opacity: 0; transform: translateY(40px) scale(0.95); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        /* Profile Header Style */
+        .profile-header {
+            padding: 36px 24px 24px 24px;
+            text-align: center;
+            position: relative;
+            background: radial-gradient(circle at center top, rgba(232, 184, 75, 0.08) 0%, transparent 70%);
+        }
+
+        .avatar-container {
+            width: 104px;
+            height: 104px;
+            margin: 0 auto 16px auto;
+            position: relative;
+        }
+
+        .avatar-frame {
+            width: 100%;
+            height: 100%;
+            border-radius: 28px;
+            background: linear-gradient(135deg, #e8b84b, #9b51e0);
+            padding: 3px;
+            transform: rotate(-4deg);
+            transition: transform 0.3s ease;
+        }
+
+        .avatar-container:hover .avatar-frame {
+            transform: rotate(0deg);
+        }
+
+        .avatar-inner {
+            width: 100%;
+            height: 100%;
+            border-radius: 26px;
+            background: #120f1a;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Space Mono', monospace;
+            font-size: 26px;
+            color: #e8b84b;
+        }
+
+        .avatar-inner img { width: 100%; height: 100%; object-fit: cover; }
+
+        .verified-icon {
+            position: absolute;
+            bottom: -2px;
+            right: -2px;
+            width: 28px;
+            height: 28px;
+            background: #e8b84b;
+            color: #08070b;
+            border-radius: 50%;
+            border: 3px solid #120f1a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: 900;
+        }
+
+        .name-title {
+            font-size: 22px;
+            font-weight: 800;
+            color: #ffffff;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .desk-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(232, 184, 75, 0.1);
+            border: 1px solid rgba(232, 184, 75, 0.3);
+            border-radius: 30px;
+            padding: 6px 16px;
+            font-size: 11px;
+            color: #e8b84b;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Card Content Body */
+        .content-body { padding: 0 24px 28px 24px; }
+
+        /* Modern Grid Metrics */
+        .metrics-box {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-bottom: 22px;
+        }
+
+        .metric-item {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 18px;
+            padding: 14px 8px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .metric-item:hover {
+            background: rgba(232, 184, 75, 0.05);
+            border-color: rgba(232, 184, 75, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .metric-val {
+            font-family: 'Space Mono', monospace;
+            font-size: 16px;
+            font-weight: 700;
+            color: #e8b84b;
+            margin-bottom: 3px;
+        }
+
+        .metric-lbl {
+            font-size: 9px;
+            color: #9a8fb9;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Action CTA Button */
+        .action-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background: linear-gradient(135deg, #e8b84b, #d49a2a);
+            color: #08070b;
+            text-decoration: none;
+            padding: 16px;
+            border-radius: 18px;
+            font-size: 14px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            margin-bottom: 22px;
+            box-shadow: 0 10px 30px rgba(232, 184, 75, 0.35);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .action-btn::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            animation: shineEffect 2.8s infinite;
+        }
+
+        @keyframes shineEffect {
+            0% { left: -100%; }
+            50%, 100% { left: 200%; }
+        }
+
+        .action-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(232, 184, 75, 0.5);
+        }
+
+        /* Feature List Items */
+        .feature-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 22px;
+        }
+
+        .feature-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background: rgba(255, 255, 255, 0.015);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            padding: 12px 16px;
+            border-radius: 16px;
+        }
+
+        .feature-icon-box {
+            width: 32px;
+            height: 32px;
+            border-radius: 10px;
+            background: rgba(138, 43, 226, 0.15);
+            border: 1px solid rgba(138, 43, 226, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        .feature-desc {
+            font-size: 13px;
+            color: #c9c2df;
+            font-weight: 500;
+        }
+
+        /* Trust Badges */
+        .trust-grid {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .trust-tag {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 6px 16px;
+            font-size: 11px;
+            color: #9a8fb9;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        /* Bottom Disclaimer Box */
+        .disclaimer-card {
+            width: 100%;
+            max-width: 420px;
+            font-size: 10px;
+            color: #8c82a8;
+            line-height: 1.6;
+            text-align: center;
+            padding: 16px 20px;
+            margin-top: 16px;
+            z-index: 2;
+            background: rgba(18, 15, 26, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .disclaimer-card strong { color: #e8b84b; }
+
+        .redirect-timer {
+            margin-top: 8px;
+            color: #00e6a0;
+            font-weight: 700;
+            font-family: 'Space Mono', monospace;
+            font-size: 11px;
+        }
+    </style>
 </head>
 <body>
 
-  <!-- ✅ Easy Variables -->
-  <script>
-    const SITE_NAME = "𝐁𝐀𝐀𝐃𝐒𝐇𝐀𝐇 𝐁𝐑𝐎𝐊𝐈𝐍𝐆 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋 ";       // 🔄 Brand Name
-    const SITE_IMAGE = "image.png";              // 🔄 Logo/Image path or URL
-    const TELEGRAM_LINK = "https://t.me/+mKDyFrvgUvs4Nzhl"; // 🔄 Telegram Link / Website Link
-  </script>
-
-  <section class="hero">
-    <div class="glass-box">
-      <div class="logo">
-        <img id="site-logo" alt="Brand Logo">
-      </div>
-      <h1 id="site-heading"></h1>
-      <p>✅ Trusted by thousands of learners</p>
-
-      <div class="stats">
-        <div class="stat-box">24/7 Updates</div>
-        <div class="stat-box">Free to Join</div>
-        <!-- <div class="stat-box">7 496 subscribers</div> -->
-      </div>
-
-      <a id="cta-btn-1" class="cta-btn">
-        <i class="fa-brands fa-telegram me-1"></i> Join on Telegram
-      </a>
-
-      <div class="benefits">
-        <div class="benefit-card"><i class="fa-solid fa-check-circle highlight"></i> Market Insights & Discussions</div>
-        <div class="benefit-card"><i class="fa-solid fa-check-circle highlight"></i> Learn with Experts</div>
-        <div class="benefit-card"><i class="fa-solid fa-check-circle highlight"></i> Practical Strategies</div>
-      </div>
-
-      <a id="cta-btn-2" class="cta-btn">
-        <i class="fa-brands fa-telegram me-1"></i> Join Now
-      </a>
-
-      <h2>⚡ Stay Ahead with Knowledge ⚡</h2>
-      <footer>Powered by <span class="highlight">Shiviadsagency</span></footer>
+    <div class="bg-shapes">
+        <div class="shape s1"></div>
+        <div class="shape s2"></div>
     </div>
-  </section>
 
-  <!-- Auto Apply Variables -->
-  <script>
-    document.getElementById("site-title").innerText = SITE_NAME;
-    document.getElementById("site-heading").innerHTML = 
-      `<i class="fa-solid fa-crown crown"></i> ${SITE_NAME} <i class="fa-solid fa-crown crown"></i>`;
-    document.getElementById("site-logo").src = SITE_IMAGE;
-    document.getElementById("cta-btn-1").href = TELEGRAM_LINK;
-    document.getElementById("cta-btn-2").href = TELEGRAM_LINK;
-  </script>
+    <!-- Top Highlight Banner -->
+    <div class="top-banner">
+        🔥 EXCLUSIVE INDEX TRADING COMMUNITY • JOIN NOW FREE
+    </div>
 
+    <!-- Main Unique Card Container -->
+    <div class="main-card">
+        <div class="profile-header">
+            <div class="avatar-container">
+                <div class="avatar-frame">
+                    <div class="avatar-inner">
+                        <img src="jg.jpg" alt="" onerror="this.style.display='none';this.parentNode.innerHTML='JB'">
+                    </div>
+                </div>
+                <div class="verified-icon">✓</div>
+            </div>
+            <div class="name-title">𝐉𝐈𝐆𝐀 𝐁𝐇𝐀𝐈 𝐆𝐔𝐉𝐑𝐀𝐓𝐈 𝐓𝐑𝐀𝐃𝐄𝐑</div>
+            <div class="desk-pill">◆ INDEX TRADING DESK</div>
+        </div>
+
+        <div class="content-body">
+            <div class="metrics-box">
+                <div class="metric-item">
+                    <div class="metric-val">24/7</div>
+                    <div class="metric-lbl">Updates</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-val">Free</div>
+                    <div class="metric-lbl">To Join</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-val">Live</div>
+                    <div class="metric-lbl">Calls</div>
+                </div>
+            </div>
+
+            <a href="https://t.me/+SuefgzY8FoUzZGRl" id="telegram-btn" class="action-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M16 8a8 8 0 1 1-16 0 8 8 0 0 1 16 0zM6.79 10.89l-.27 3.67c.39 0 .56-.17.77-.38l1.85-1.76 3.84 2.8c.7.39 1.19.19 1.36-.65l2.47-11.59c.22-.98-.35-1.37-1.05-1.14L1.13 6.24c-.95.37-.93.9-.17 1.14l3.57 1.11 8.3-5.23c.39-.26.74-.12.45.14L6.79 10.89z"/>
+                </svg>
+                JOIN TELEGRAM CHANNEL
+            </a>
+
+            <div class="feature-list">
+                <div class="feature-row">
+                    <div class="feature-icon-box">📊</div>
+                    <div class="feature-desc">Market Insights & Discussions</div>
+                </div>
+                <div class="feature-row">
+                    <div class="feature-icon-box">🎓</div>
+                    <div class="feature-desc">Learn with Experts</div>
+                </div>
+                <div class="feature-row">
+                    <div class="feature-icon-box">⚡</div>
+                    <div class="feature-desc">Practical Trading Strategies</div>
+                </div>
+            </div>
+
+            <div class="trust-grid">
+                <div class="trust-tag">✦ TRUSTED COMMUNITY</div>
+                <div class="trust-tag">✦ CA BACKED</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Disclaimer & Auto-redirect Box -->
+    <div class="disclaimer-card">
+        <strong>DISCLAIMER:</strong> Educational platform. Not SEBI registered. No tips or investment advice provided. Trading involves financial risk. This site is not part of Meta.
+        <div class="redirect-timer">Redirecting in <span id="timer">15</span>s...</div>
+    </div>
+
+    <script>
+        let timeLeft = 15;
+        const timerElement = document.getElementById("timer");
+        const targetUrl = document.getElementById("telegram-btn").getAttribute("href");
+
+        const countdown = setInterval(() => {
+            timeLeft--;
+            if (timeLeft > 0) {
+                timerElement.textContent = timeLeft;
+            } else {
+                clearInterval(countdown);
+                timerElement.parentElement.textContent = "Redirecting now...";
+                window.location.href = targetUrl;
+            }
+        }, 1000);
+    </script>
 </body>
 </html>
